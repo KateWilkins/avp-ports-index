@@ -538,6 +538,14 @@ events:
   kind: emulator
   logged: '2026-12-24T14:23:20Z'
   name: RetroArch for Apple Vision Pro
+- at: '2026-12-24T06:29:30Z'
+  event: unavailable
+  game: PAYDAY 2
+  id: payday2-vr
+  kind: port
+  logged: '2026-12-26T19:26:55Z'
+  name: PAYDAY 2 VR on Apple Vision Pro
+  reason: repo-gone
 schema_version: 1
 seen:
   listed:
@@ -789,16 +797,6 @@ seen:
       prebuilt: false
       repo: https://github.com/Ywach404/parasite-avp
       status: developer-verified
-      testflight: false
-      verified: false
-    payday2-vr:
-      developer: '@icykona'
-      game: PAYDAY 2
-      kind: port
-      name: PAYDAY 2 VR on Apple Vision Pro
-      prebuilt: false
-      repo: https://github.com/icykona/Payday-2-Vision-Pro-Native
-      status: working
       testflight: false
       verified: false
     perfect-dark:
@@ -1053,6 +1051,11 @@ seen:
       verified: false
   removed: []
   unavailable:
+    payday2-vr:
+      game: PAYDAY 2
+      name: PAYDAY 2 VR on Apple Vision Pro
+      reason: repo-gone
+      since: '2026-12-24T06:29:30Z'
     santosvision:
       game: Grand Theft Auto V
       name: V

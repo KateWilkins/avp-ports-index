@@ -44,13 +44,12 @@ From the port's README at d174a41d2de1.
 - [LiquidAzir](https://github.com/LiquidAzir/animal-crossing-vr): animal-crossing-vr, the VR mod this port is built on
 - [ACreTeam](https://github.com/ACreTeam/ac-decomp): Animal Crossing decompilation
 - [flyngmt](https://github.com/flyngmt/ACGC-PC-Port): ACGC-PC-Port, the native PC port
-- [zwaetschge](https://github.com/zwaetschge/ACGC-Android-Port): ACGC-Android-Port, the 64-bit base
+- zwaetschge: ACGC-Android-Port, the 64-bit base
 - [iChris4](https://github.com/iChris4/Wiicompiled_VR): WiiCompiled Vision, source of the visionOS OpenXR provider
 
 ## Upstream projects
 
 - <https://github.com/LiquidAzir/animal-crossing-vr>
-- <https://github.com/zwaetschge/ACGC-Android-Port>
 - <https://github.com/flyngmt/ACGC-PC-Port>
 - <https://github.com/ACreTeam/ac-decomp>
 
