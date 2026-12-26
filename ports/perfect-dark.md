@@ -32,9 +32,9 @@ Perfect Dark on Apple Vision Pro: the decompilation through the PC port and Dab'
 
 ## Screenshots
 
-From the port's README at 56f4349f9ca7.
+From the port's README at 42f1253c1755.
 
-<img src="https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/56f4349f9ca710b74d4a5766b1b8e520a4a90e83/docs/screenshots/vision-pro-airbase-xbla.jpg" alt="Perfect Dark on Apple Vision Pro — Air Base, XBLA art" width="400">
+<img src="https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/42f1253c1755705b8400ed7f60cd66512131df4d/docs/screenshots/vision-pro-airbase-xbla.jpg" alt="Perfect Dark on Apple Vision Pro — Air Base, XBLA art" width="400">
 
 ## Credits
 

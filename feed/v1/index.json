@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-26T07:29:05Z",
+  "generated_at": "2026-12-26T19:04:33Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1135,7 +1135,7 @@
       "description": "Metroid Prime in native VR, built from the PrimeDecomp decompilation with no emulator: a 6DoF arm cannon that follows your Sense controller or Joy-Con, room-scale movement, and randomizer and Archipelago support. By Nobbie and iChris4. Bring your own disc image.",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/primedgun.md",
       "media": {
-        "commit": "8d097ccd9639992b1ca9028acef8af604db2de5a",
+        "commit": "f16a91127e1a413854af818e0e293b940ca936f1",
         "source": "readme",
         "icon": {
           "kind": "layered",
@@ -1146,7 +1146,7 @@
               "height": 1024,
               "layer": "back",
               "sha256": "f3012a4c682e1c2dc1f5d30098dc6073092b994b2b2fa0ced8199da0339706ad",
-              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/8d097ccd9639992b1ca9028acef8af604db2de5a/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/f16a91127e1a413854af818e0e293b940ca936f1/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
               "width": 1024
             },
             {
@@ -1155,7 +1155,7 @@
               "height": 1024,
               "layer": "front",
               "sha256": "50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4",
-              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/8d097ccd9639992b1ca9028acef8af604db2de5a/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/f16a91127e1a413854af818e0e293b940ca936f1/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]
@@ -1279,7 +1279,7 @@
       "description": "Perfect Dark on Apple Vision Pro: the decompilation through the PC port and Dab's Mod, on Metal. A 2D window or a stereoscopic 3D screen in your room, with optional Xbox 360 (XBLA) art and GoldenEye 007 (GE Plus) from your own copies. Bring your own ROM. Listed from a copy with an install guide.",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/perfect-dark.md",
       "media": {
-        "commit": "56f4349f9ca710b74d4a5766b1b8e520a4a90e83",
+        "commit": "42f1253c1755705b8400ed7f60cd66512131df4d",
         "source": "readme",
         "icon": {
           "kind": "layered",
@@ -1290,7 +1290,7 @@
               "height": 1024,
               "layer": "back",
               "sha256": "cd35d58f304b8d8fad68411d5b2fb0f210d656a61d07c87f3b62086981ec2bec",
-              "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/56f4349f9ca710b74d4a5766b1b8e520a4a90e83/app/ios/Assets-visionos.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/img.png",
+              "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/42f1253c1755705b8400ed7f60cd66512131df4d/app/ios/Assets-visionos.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/img.png",
               "width": 1024
             },
             {
@@ -1299,7 +1299,7 @@
               "height": 1024,
               "layer": "front",
               "sha256": "caf8c14e1c24936f3fd449db79e5758953d72d13f60bbb9d91c6644c3c514bc8",
-              "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/56f4349f9ca710b74d4a5766b1b8e520a4a90e83/app/ios/Assets-visionos.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/img.png",
+              "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/42f1253c1755705b8400ed7f60cd66512131df4d/app/ios/Assets-visionos.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/img.png",
               "width": 1024
             }
           ]
@@ -1311,7 +1311,7 @@
             "format": "jpeg",
             "height": 1080,
             "sha256": "da78a15556401ef1bccf64c8b37581ac48699681b8922b9ccb86b96ee23724bd",
-            "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/56f4349f9ca710b74d4a5766b1b8e520a4a90e83/docs/screenshots/vision-pro-airbase-xbla.jpg",
+            "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/42f1253c1755705b8400ed7f60cd66512131df4d/docs/screenshots/vision-pro-airbase-xbla.jpg",
             "width": 1920
           }
         ]
