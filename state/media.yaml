@@ -379,37 +379,6 @@ embrace:
     width: 1920
   skipped: []
   source: entry
-ets2-vr:
-  choice: null
-  collected_at: '2026-12-21T17:59:19Z'
-  commit: 16538843c1ab4cd32fc02659f5067fa9a3ddf7cf
-  icon:
-    kind: layered
-    layers:
-    - bytes: 109718
-      format: png
-      height: 1024
-      layer: back
-      sha256: d2713e3517eac4d5c6128c702b8e8cb1c4420947ee45b481e65effb8580115f0
-      url: https://raw.githubusercontent.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
-      width: 1024
-    - bytes: 365831
-      format: png
-      height: 1024
-      layer: middle
-      sha256: 99039788e007be6a3bd2ee84dec3a813d1c779326fa16b773123c811bab88137
-      url: https://raw.githubusercontent.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
-      width: 1024
-    - bytes: 653609
-      format: png
-      height: 1024
-      layer: front
-      sha256: e07f9b7c457eeb2389fc75790b23f78497d5551401faa54ce5b6e381aedf9567
-      url: https://raw.githubusercontent.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
-      width: 1024
-  screenshots: []
-  skipped: []
-  source: readme
 galaxyvision:
   choice: null
   collected_at: '2026-10-30T16:05:45Z'
@@ -723,37 +692,6 @@ parasite-avp:
     width: 480
   skipped: []
   source: entry
-payday2-vr:
-  choice: null
-  collected_at: '2026-12-21T17:50:25Z'
-  commit: 6cd05c780d238b56c88090a7e0f8858e3836c5cf
-  icon:
-    kind: layered
-    layers:
-    - bytes: 68936
-      format: png
-      height: 1024
-      layer: back
-      sha256: f67a74b11e75d25f94fc9aee4b1f8bd538cdb25350ec0f1071fd3f49ff526425
-      url: https://raw.githubusercontent.com/icykona/Payday-2-Vision-Pro-Native/6cd05c780d238b56c88090a7e0f8858e3836c5cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
-      width: 1024
-    - bytes: 56086
-      format: png
-      height: 1024
-      layer: middle
-      sha256: 951b72f568354458cb164afd3a0e0ef0fb5b9de0150cbf15a41227e3add3568c
-      url: https://raw.githubusercontent.com/icykona/Payday-2-Vision-Pro-Native/6cd05c780d238b56c88090a7e0f8858e3836c5cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
-      width: 1024
-    - bytes: 51087
-      format: png
-      height: 1024
-      layer: front
-      sha256: 0be480ed8289e23992b9335d49e8e566ad4c6a949553c8ba9efa98bd98d49620
-      url: https://raw.githubusercontent.com/icykona/Payday-2-Vision-Pro-Native/6cd05c780d238b56c88090a7e0f8858e3836c5cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
-      width: 1024
-  screenshots: []
-  skipped: []
-  source: readme
 perfect-dark:
   choice: null
   collected_at: '2026-12-26T19:04:31Z'
@@ -783,37 +721,6 @@ perfect-dark:
     sha256: da78a15556401ef1bccf64c8b37581ac48699681b8922b9ccb86b96ee23724bd
     url: https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/42f1253c1755705b8400ed7f60cd66512131df4d/docs/screenshots/vision-pro-airbase-xbla.jpg
     width: 1920
-  skipped: []
-  source: readme
-phasmophobia-vr:
-  choice: null
-  collected_at: '2026-12-21T17:59:19Z'
-  commit: f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50
-  icon:
-    kind: layered
-    layers:
-    - bytes: 6488
-      format: png
-      height: 1024
-      layer: back
-      sha256: a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0
-      url: https://raw.githubusercontent.com/icykona/Phasmophobia-Vision-Pro-Native/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
-      width: 1024
-    - bytes: 45251
-      format: png
-      height: 1024
-      layer: middle
-      sha256: cedf17fd0872211811ffb8c3875bf03cbdf546dc25eebfa3a9e074f5ab455d4f
-      url: https://raw.githubusercontent.com/icykona/Phasmophobia-Vision-Pro-Native/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
-      width: 1024
-    - bytes: 45062
-      format: png
-      height: 1024
-      layer: front
-      sha256: 9c16984f53c5f128fa78991df763e0f33ff2cdd07f48dc5caf6210e2e42510e6
-      url: https://raw.githubusercontent.com/icykona/Phasmophobia-Vision-Pro-Native/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
-      width: 1024
-  screenshots: []
   skipped: []
   source: readme
 pokemon-gen1recomp:
