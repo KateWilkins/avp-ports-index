@@ -9,6 +9,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## December 2026
 
+- **Dec 24.** Phasmophobia VR on Apple Vision Pro (*Phasmophobia*) is no longer available: the repo was deleted or made private. It's kept in the [Unavailable ports](README.md#unavailable-ports) record.
 - **Dec 24.** PAYDAY 2 VR on Apple Vision Pro (*PAYDAY 2*) is no longer available: the repo was deleted or made private. It's kept in the [Unavailable ports](README.md#unavailable-ports) record.
 - **Dec 24.** New emulator: [RetroArch for Apple Vision Pro](ports/retroarch-visionos.md) by @rebelancap, for NES, SNES, N64, PlayStation and more.
 - **Dec 24.** New emulator: [nxnative](ports/nxnative.md) by @KateWilkins, for Nintendo Switch and Switch 2 games.
@@ -16,13 +17,13 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 - **Dec 22.** *World of Warcraft* joined the index: [Slashplayed](ports/slashplayed.md) by @paulstraw.
 - **Dec 22.** *Super Mario 64* joined the index: [Mario 64 MR Vision](ports/mario64mr-vision.md) by @zlinoliver.
 - **Dec 22.** *Metroid Prime 2: Echoes* joined the index: [PrimedGun Echoes](ports/primedgun-echoes.md) by @iChris4.
-- **Dec 21.** [Phasmophobia VR on Apple Vision Pro](ports/phasmophobia-vr.md) (*Phasmophobia*): now listed from [icykona/Phasmophobia-Vision-Pro-Native](https://github.com/icykona/Phasmophobia-Vision-Pro-Native).
+- **Dec 21.** Phasmophobia VR on Apple Vision Pro (*Phasmophobia*): now listed from [icykona/Phasmophobia-Vision-Pro-Native](https://github.com/icykona/Phasmophobia-Vision-Pro-Native).
 - **Dec 21.** [Euro Truck Simulator 2 VR on Apple Vision Pro](ports/ets2-vr.md) (*Euro Truck Simulator 2*): now listed from [icykona/European-Truck-Simulator-2-Vision-Pro-Native-](https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-).
 - **Dec 21.** *PAYDAY 2* joined the index: PAYDAY 2 VR on Apple Vision Pro by @icykona.
 - **Dec 21.** *Daytona USA* joined the index: [Daytona Vision](ports/daytona-vision.md) by @djfumberger.
 - **Dec 21.** [AVPcraft](ports/avp-craft.md) (*Minecraft: Java Edition*) is back on the list.
 - **Dec 21.** AVPcraft (*Minecraft: Java Edition*) came off the index.
-- **Dec 7.** *Phasmophobia* joined the index: [Phasmophobia VR on Apple Vision Pro](ports/phasmophobia-vr.md) by @KiiWiiMeow.
+- **Dec 7.** *Phasmophobia* joined the index: Phasmophobia VR on Apple Vision Pro by @KiiWiiMeow.
 - **Dec 7.** *Euro Truck Simulator 2* joined the index: [Euro Truck Simulator 2 VR on Apple Vision Pro](ports/ets2-vr.md) by @KiiWiiMeow.
 - **Dec 4.** [WiiCompiled Vision](ports/wiicompiled-vr.md) (*Mario Kart Wii*): now listed from [iChris4/Wiicompiled_VR](https://github.com/iChris4/Wiicompiled_VR).
 - **Dec 2.** *Parasite Eve* joined the index: [Parasite AVP](ports/parasite-avp.md) by A. Cervantez.

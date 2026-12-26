@@ -546,6 +546,14 @@ events:
   logged: '2026-12-26T19:26:55Z'
   name: PAYDAY 2 VR on Apple Vision Pro
   reason: repo-gone
+- at: '2026-12-24T06:29:30Z'
+  event: unavailable
+  game: Phasmophobia
+  id: phasmophobia-vr
+  kind: port
+  logged: '2026-12-26T19:27:22Z'
+  name: Phasmophobia VR on Apple Vision Pro
+  reason: repo-gone
 schema_version: 1
 seen:
   listed:
@@ -809,16 +817,6 @@ seen:
       status: working
       testflight: false
       verified: false
-    phasmophobia-vr:
-      developer: '@icykona'
-      game: Phasmophobia
-      kind: port
-      name: Phasmophobia VR on Apple Vision Pro
-      prebuilt: false
-      repo: https://github.com/icykona/Phasmophobia-Vision-Pro-Native
-      status: partially-working
-      testflight: false
-      verified: false
     pokemon-gen1recomp:
       developer: '@myMartek'
       game: Pokémon Red, Blue and Yellow
@@ -1054,6 +1052,11 @@ seen:
     payday2-vr:
       game: PAYDAY 2
       name: PAYDAY 2 VR on Apple Vision Pro
+      reason: repo-gone
+      since: '2026-12-24T06:29:30Z'
+    phasmophobia-vr:
+      game: Phasmophobia
+      name: Phasmophobia VR on Apple Vision Pro
       reason: repo-gone
       since: '2026-12-24T06:29:30Z'
     santosvision:

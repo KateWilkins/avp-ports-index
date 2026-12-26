@@ -270,13 +270,14 @@ perfect-dark:
   submitted_by: edgytoast
   submitted_by_id: 146565462
 phasmophobia-vr:
-  by: merge
-  changed_at: '2026-12-21T17:59:17Z'
+  by: kill-switch
+  changed_at: '2026-12-26T19:27:21Z'
   listed_at: '2026-12-07T20:01:02Z'
   owner_approved: true
+  reason: repo-gone
   repo: https://github.com/icykona/Phasmophobia-Vision-Pro-Native
   repo_id: 1498682896
-  status: listed
+  status: delisted-decay
   submitted_by: edgytoast
   submitted_by_id: 146565462
 pokemon-gen1recomp:
