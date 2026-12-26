@@ -554,6 +554,14 @@ events:
   logged: '2026-12-26T19:27:22Z'
   name: Phasmophobia VR on Apple Vision Pro
   reason: repo-gone
+- at: '2026-12-24T06:29:30Z'
+  event: unavailable
+  game: Euro Truck Simulator 2
+  id: ets2-vr
+  kind: port
+  logged: '2026-12-26T19:27:47Z'
+  name: Euro Truck Simulator 2 VR on Apple Vision Pro
+  reason: repo-gone
 schema_version: 1
 seen:
   listed:
@@ -655,16 +663,6 @@ seen:
       prebuilt: false
       repo: https://github.com/Ywach404/embrace
       status: developer-verified
-      testflight: false
-      verified: false
-    ets2-vr:
-      developer: '@icykona'
-      game: Euro Truck Simulator 2
-      kind: port
-      name: Euro Truck Simulator 2 VR on Apple Vision Pro
-      prebuilt: false
-      repo: https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-
-      status: working
       testflight: false
       verified: false
     galaxyvision:
@@ -1049,6 +1047,11 @@ seen:
       verified: false
   removed: []
   unavailable:
+    ets2-vr:
+      game: Euro Truck Simulator 2
+      name: Euro Truck Simulator 2 VR on Apple Vision Pro
+      reason: repo-gone
+      since: '2026-12-24T06:29:30Z'
     payday2-vr:
       game: PAYDAY 2
       name: PAYDAY 2 VR on Apple Vision Pro
