@@ -17,13 +17,13 @@ Then follow the [install guide](https://github.com/paulstraw/slashplayed/blob/b8
 | Status | Working: Unofficial: Blizzard doesn't support it, and the developer warns accounts could be actioned. Keeps your Battle.net login on the headset; optional Apple ID sign-in uses a third-party server. Needs a WoW subscription, hardware keyboard, loopback VPN \(e.g. WireGuard\), visionOS 27. |
 | Plays as | 2D |
 | Health | OK |
-| Scan | Scanned 2026-12-24 · 0 commits since |
+| Scan | Scanned 2026-12-24 · 2 commits since |
 | Source (scanned) | [paulstraw/slashplayed at b80f11665eac](https://github.com/paulstraw/slashplayed/tree/b80f11665eac00d31f179a6eddd089fab6d3be2a) |
 | Install guide | [README.md\#get-started at b80f11665eac](https://github.com/paulstraw/slashplayed/blob/b80f11665eac00d31f179a6eddd089fab6d3be2a/README.md#get-started) |
 | Prebuilt app | The developer publishes an app you can sideload; see their repo. The index's safety check covers the source code, not the app. |
 | Repo | [paulstraw/slashplayed](https://github.com/paulstraw/slashplayed) |
 | License | MIT |
-| Last commit | 2026-12-24 |
+| Last commit | 2026-12-27 |
 | visionOS | 27.0 or later |
 | Input | keyboard and mouse |
 | Tags | world-of-warcraft, mmo, rpg, blizzard, mac-client |
