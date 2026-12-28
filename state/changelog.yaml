@@ -570,6 +570,14 @@ events:
   kind: port
   logged: '2026-12-28T14:34:10Z'
   name: Voyager Arcade
+- at: '2026-12-28T16:24:06Z'
+  developer: '@kristenadd'
+  event: added
+  game: GRID Legends
+  id: grid-legends-vision-pro
+  kind: port
+  logged: '2026-12-28T16:24:09Z'
+  name: GridLegendsVisionPro
 schema_version: 1
 seen:
   listed:
@@ -690,6 +698,16 @@ seen:
       name: GoldenEye 007
       prebuilt: true
       repo: https://github.com/edgytoast/GoldenEye-Recomp-ios
+      status: working
+      testflight: false
+      verified: false
+    grid-legends-vision-pro:
+      developer: '@kristenadd'
+      game: GRID Legends
+      kind: port
+      name: GridLegendsVisionPro
+      prebuilt: false
+      repo: https://github.com/edgytoast/grid-legends-vision-pro
       status: working
       testflight: false
       verified: false

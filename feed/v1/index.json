@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-28T14:34:10Z",
+  "generated_at": "2026-12-28T16:24:09Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -968,6 +968,98 @@
       ],
       "description": "The 2002 Star Trek: Voyager light-gun arcade game on Apple Vision Pro, translated to native arm64 from your own copy at build time, with no emulator. A floating window you aim at by looking and pinching, with a controller, or with two PS VR2 Sense light guns. Bring your own game folder.",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/voyager-arcade-decomp.md",
+      "media": null
+    },
+    {
+      "id": "grid-legends-vision-pro",
+      "name": "GridLegendsVisionPro",
+      "kind": "port",
+      "game": {
+        "title": "GRID Legends",
+        "original_platform": "pc",
+        "original_release_year": 2022
+      },
+      "repo_url": "https://github.com/edgytoast/grid-legends-vision-pro",
+      "source_ref": null,
+      "source_url": "https://github.com/edgytoast/grid-legends-vision-pro/tree/6fa628ffdb8e5aa5ea1afe476e52f77ac4537a2a",
+      "install_doc_url": "https://github.com/edgytoast/grid-legends-vision-pro/blob/6fa628ffdb8e5aa5ea1afe476e52f77ac4537a2a/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "kristenadd",
+        "url": null,
+        "github_verified": false
+      },
+      "credits": [
+        {
+          "name": "kristenadd",
+          "role": "GridLegendsVisionPro, the visionOS port",
+          "url": "https://github.com/kristenadd/grid-legends-vision-pro"
+        },
+        {
+          "name": "Trevorbilt",
+          "role": "Install guide and AVP Ports Index listing",
+          "url": "https://trevorbilt.com"
+        },
+        {
+          "name": "Ag3497120",
+          "role": "VXpro, the visionOS layer it builds on",
+          "url": "https://github.com/Ag3497120/VXpro"
+        },
+        {
+          "name": "Codemasters, Electronic Arts and Feral Interactive",
+          "role": "Original game and its Mac edition",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/kristenadd/grid-legends-vision-pro",
+        "https://github.com/Ag3497120/VXpro"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "Menus and full races played on a headset with an Xbox controller, per the developer. 1280x720 at 60 fps on the Low preset; higher presets can run out of memory. Needs a paid developer account and about 40 GB free on the headset. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "6fa628ffdb8e5aa5ea1afe476e52f77ac4537a2a",
+      "scanned_at": "2026-12-28T16:24:06Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-28T14:10:34Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "MIT"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "2d"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "grid-legends",
+        "racing",
+        "driving",
+        "mac-app-store",
+        "codemasters",
+        "feral-interactive"
+      ],
+      "description": "GRID Legends' Mac App Store edition in a floating window on Apple Vision Pro, running the game's own Apple-silicon code on the headset with no streaming or emulation. Built on VXpro; your Mac prepares and installs your own copy. Play with a game controller, with rumble.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/grid-legends-vision-pro.md",
       "media": null
     },
     {

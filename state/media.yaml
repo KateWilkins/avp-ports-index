@@ -425,6 +425,14 @@ goldeneye-xbla:
     width: 1920
   skipped: []
   source: readme
+grid-legends-vision-pro:
+  choice: null
+  collected_at: '2026-12-28T16:24:09Z'
+  commit: 6fa628ffdb8e5aa5ea1afe476e52f77ac4537a2a
+  icon: null
+  screenshots: []
+  skipped: []
+  source: readme
 half-life-alyx:
   choice: null
   collected_at: '2026-11-25T20:20:36Z'
