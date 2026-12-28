@@ -17,12 +17,12 @@ Then follow the [install guide](https://github.com/iChris4/Wiicompiled_VR/blob/d
 | Status | Working: Runs on Apple Vision Pro \(tested on visionOS 26.6.1\): the game opens in its own window and immersive races enter and leave on their own. The docs call the port experimental; comfort, frame timing and hand driving are still being tuned. Needs Xcode 26. |
 | Plays as | 2D, 3D immersive, 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-12-04 · 0 commits since |
+| Scan | Scanned 2026-12-04 · 1 commit since |
 | Source (scanned) | [iChris4/Wiicompiled_VR at df362e054fc7](https://github.com/iChris4/Wiicompiled_VR/tree/df362e054fc73c6647e9251f0d8bb39b5038ff20) |
 | Install guide | [AVP-INSTALL.md at df362e054fc7](https://github.com/iChris4/Wiicompiled_VR/blob/df362e054fc73c6647e9251f0d8bb39b5038ff20/AVP-INSTALL.md) |
 | Repo | [iChris4/Wiicompiled_VR](https://github.com/iChris4/Wiicompiled_VR) |
 | License | GPL-3.0 |
-| Last commit | 2026-12-02 |
+| Last commit | 2026-12-27 |
 | visionOS | 2.0 or later |
 | Input | game controller, hand tracking |
 | Tags | racing, kart, mario-kart, wii, recompilation, vr, first-person, hand-tracking |

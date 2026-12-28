@@ -32,9 +32,9 @@ World of Warcraft in a window on Apple Vision Pro: Blizzard's official Mac clien
 
 ## Screenshots
 
-From the port's repo at b80f11665eac.
+From the port's repo at 8f77a0a4304f.
 
-<img src="https://raw.githubusercontent.com/paulstraw/slashplayed/b80f11665eac00d31f179a6eddd089fab6d3be2a/site/screenshot.png" alt="Screenshot of Slashplayed" width="400">
+<img src="https://raw.githubusercontent.com/paulstraw/slashplayed/8f77a0a4304f55bff8fffdbb97cdada1edcfc63f/site/screenshot.png" alt="Screenshot of Slashplayed" width="400">
 
 ## Credits
 
