@@ -1636,7 +1636,7 @@ vxpro:
   warnings: []
 wiicompiled-vr:
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-14T21:32:22Z'
@@ -1657,15 +1657,16 @@ wiicompiled-vr:
   rescan_hold: false
   routes:
   - S1-11d
-  scan_confidence: 95
+  scan_confidence: 92
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-12-04T19:46:11Z'
-  scanned_commit: df362e054fc73c6647e9251f0d8bb39b5038ff20
+  scan_state: current
+  scan_unchanged_flags: 0
+  scanned_at: '2026-12-28T07:10:53Z'
+  scanned_commit: 409722a030c817c354c8f97892d15c80a30a83c0
   testflight: null
   warnings: []
 wind-waker-vr:

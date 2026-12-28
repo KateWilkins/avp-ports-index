@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-28T06:43:17Z",
+  "generated_at": "2026-12-28T07:10:55Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -892,8 +892,8 @@
       },
       "repo_url": "https://github.com/iChris4/Wiicompiled_VR",
       "source_ref": null,
-      "source_url": "https://github.com/iChris4/Wiicompiled_VR/tree/df362e054fc73c6647e9251f0d8bb39b5038ff20",
-      "install_doc_url": "https://github.com/iChris4/Wiicompiled_VR/blob/df362e054fc73c6647e9251f0d8bb39b5038ff20/AVP-INSTALL.md",
+      "source_url": "https://github.com/iChris4/Wiicompiled_VR/tree/409722a030c817c354c8f97892d15c80a30a83c0",
+      "install_doc_url": "https://github.com/iChris4/Wiicompiled_VR/blob/409722a030c817c354c8f97892d15c80a30a83c0/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": null,
@@ -967,11 +967,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "df362e054fc73c6647e9251f0d8bb39b5038ff20",
-      "scanned_at": "2026-12-04T19:46:11Z",
+      "scanned_commit": "409722a030c817c354c8f97892d15c80a30a83c0",
+      "scanned_at": "2026-12-28T07:10:53Z",
       "scan_kind": "automated",
-      "commits_since_scan": 1,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-27T22:04:40Z",
       "license": {
