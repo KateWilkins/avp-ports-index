@@ -9,6 +9,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## December 2026
 
+- **Dec 28.** *Star Trek: Voyager – The Arcade Game* joined the index: [Voyager Arcade](ports/voyager-arcade-decomp.md) by @kristenadd.
 - **Dec 24.** Euro Truck Simulator 2 VR on Apple Vision Pro (*Euro Truck Simulator 2*) is no longer available: the repo was deleted or made private. It's kept in the [Unavailable ports](README.md#unavailable-ports) record.
 - **Dec 24.** Phasmophobia VR on Apple Vision Pro (*Phasmophobia*) is no longer available: the repo was deleted or made private. It's kept in the [Unavailable ports](README.md#unavailable-ports) record.
 - **Dec 24.** PAYDAY 2 VR on Apple Vision Pro (*PAYDAY 2*) is no longer available: the repo was deleted or made private. It's kept in the [Unavailable ports](README.md#unavailable-ports) record.

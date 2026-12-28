@@ -31,9 +31,9 @@ Mario Kart Wii on Apple Vision Pro through WiiCompiled, a static recompilation w
 
 ## Screenshots
 
-From the port's README at df362e054fc7.
+From the port's README at 409722a030c8.
 
-<img src="https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/docs/images/wiicompiled-vr-logo.png" alt="Mario Kart WiiCompiled VR logo (logo by Inkwreck)" width="400">
+<img src="https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/409722a030c817c354c8f97892d15c80a30a83c0/docs/images/wiicompiled-vr-logo.png" alt="Mario Kart WiiCompiled VR logo (logo by Inkwreck)" width="400">
 
 ## Credits
 

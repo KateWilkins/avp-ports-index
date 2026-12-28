@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-28T07:10:55Z",
+  "generated_at": "2026-12-28T14:34:10Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -882,6 +882,95 @@
       }
     },
     {
+      "id": "voyager-arcade-decomp",
+      "name": "Voyager Arcade",
+      "kind": "port",
+      "game": {
+        "title": "Star Trek: Voyager – The Arcade Game",
+        "original_platform": "other",
+        "original_release_year": 2002
+      },
+      "repo_url": "https://github.com/edgytoast/voyager-arcade-decomp",
+      "source_ref": null,
+      "source_url": "https://github.com/edgytoast/voyager-arcade-decomp/tree/7729f66232c0c261c868fa2c5c656575430716fc",
+      "install_doc_url": "https://github.com/edgytoast/voyager-arcade-decomp/blob/7729f66232c0c261c868fa2c5c656575430716fc/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "kristenadd",
+        "url": null,
+        "github_verified": false
+      },
+      "credits": [
+        {
+          "name": "kristenadd",
+          "role": "The native port, including the Apple Vision Pro build",
+          "url": "https://github.com/kristenadd/voyager-arcade-decomp"
+        },
+        {
+          "name": "Trevorbilt",
+          "role": "Install guide and AVP Ports Index listing",
+          "url": "https://trevorbilt.com"
+        },
+        {
+          "name": "Team Play and Monaco Entertainment",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/kristenadd/voyager-arcade-decomp"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "The game, sound and service menu run on Apple Vision Pro, per the developer, with PS VR2 Sense controllers as light guns for two players. Needs a paid developer account and your own copy of build e4. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "7729f66232c0c261c868fa2c5c656575430716fc",
+      "scanned_at": "2026-12-28T14:34:04Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-28T14:11:08Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "MIT"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller",
+        "hand-tracking"
+      ],
+      "experiences": [
+        "2d"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "star-trek",
+        "star-trek-voyager",
+        "arcade",
+        "light-gun",
+        "shooter",
+        "static-recompilation",
+        "psvr2-sense",
+        "two-player"
+      ],
+      "description": "The 2002 Star Trek: Voyager light-gun arcade game on Apple Vision Pro, translated to native arm64 from your own copy at build time, with no emulator. A floating window you aim at by looking and pinching, with a controller, or with two PS VR2 Sense light guns. Bring your own game folder.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/voyager-arcade-decomp.md",
+      "media": null
+    },
+    {
       "id": "wiicompiled-vr",
       "name": "WiiCompiled Vision",
       "kind": "port",
@@ -1004,7 +1093,7 @@
       "description": "Mario Kart Wii on Apple Vision Pro through WiiCompiled, a static recompilation with no emulator: 6DoF stereo races, from the chase camera or a life-size cockpit, with the game in its own window beside your other apps. Bring your own PAL disc image.",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/wiicompiled-vr.md",
       "media": {
-        "commit": "df362e054fc73c6647e9251f0d8bb39b5038ff20",
+        "commit": "409722a030c817c354c8f97892d15c80a30a83c0",
         "source": "readme",
         "icon": {
           "kind": "layered",
@@ -1015,7 +1104,7 @@
               "height": 1024,
               "layer": "back",
               "sha256": "41b9bcea04bbdef6f1d19cf5f8eddcbb69ed38b29f9189f9d0b1c6d9dc4286a0",
-              "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/409722a030c817c354c8f97892d15c80a30a83c0/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
               "width": 1024
             },
             {
@@ -1024,7 +1113,7 @@
               "height": 1024,
               "layer": "middle",
               "sha256": "060a7a5052f86fdf1197a06cfb620c32178ff7117edce35dfe8f938d47e98e03",
-              "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/409722a030c817c354c8f97892d15c80a30a83c0/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
               "width": 1024
             },
             {
@@ -1033,7 +1122,7 @@
               "height": 1024,
               "layer": "front",
               "sha256": "82e8514c1ef50f441942b49c0a5d6a5126e69248d917525ff5b044957895ecfc",
-              "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/409722a030c817c354c8f97892d15c80a30a83c0/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]
@@ -1045,7 +1134,7 @@
             "format": "png",
             "height": 2464,
             "sha256": "8c4c7ab51ac2ebbcf803f82e366e226a59ce8af0fcfef6b6517cf5e6747e8668",
-            "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/docs/images/wiicompiled-vr-logo.png",
+            "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/409722a030c817c354c8f97892d15c80a30a83c0/docs/images/wiicompiled-vr-logo.png",
             "width": 4190
           }
         ]

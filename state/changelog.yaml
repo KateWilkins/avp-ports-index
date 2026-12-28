@@ -562,6 +562,14 @@ events:
   logged: '2026-12-26T19:27:47Z'
   name: Euro Truck Simulator 2 VR on Apple Vision Pro
   reason: repo-gone
+- at: '2026-12-28T14:34:05Z'
+  developer: '@kristenadd'
+  event: added
+  game: 'Star Trek: Voyager – The Arcade Game'
+  id: voyager-arcade-decomp
+  kind: port
+  logged: '2026-12-28T14:34:10Z'
+  name: Voyager Arcade
 schema_version: 1
 seen:
   listed:
@@ -1004,6 +1012,16 @@ seen:
       repo: https://github.com/edgytoast/voxelnative
       status: working
       testflight: true
+      verified: false
+    voyager-arcade-decomp:
+      developer: '@kristenadd'
+      game: 'Star Trek: Voyager – The Arcade Game'
+      kind: port
+      name: Voyager Arcade
+      prebuilt: false
+      repo: https://github.com/edgytoast/voyager-arcade-decomp
+      status: working
+      testflight: false
       verified: false
     vxpro:
       developer: '@Ag3497120'
